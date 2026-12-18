@@ -1,5 +1,11 @@
 # DHIS2 Climate Tools &#127757;
 
+> [!NOTE]
+> **Climate Tools is being replaced by Open Geo Service.**
+> [Open Geo Service](https://open-geo-service.dhis2.org/) does what Climate Tools did, and more: it's an open-source geospatial data service that each country can run on its own infrastructure. It fetches climate and environmental data from sources such as CHIRPS, ERA5 and WorldPop, keeps it up to date, and allows custom processing and delivery of aggregated results to external services like DHIS2 and Chap.
+>
+> Open Geo Service is in early development and not yet officially released, so its features and interfaces may still change.
+
 [![Runs installation and usage tests across platforms and Python versions](https://github.com/dhis2/climate-tools/actions/workflows/tests.yml/badge.svg)](https://github.com/dhis2/climate-tools/actions/workflows/tests.yml)
 [![Verifies successful deployment to website](https://github.com/dhis2/climate-tools/actions/workflows/deploy.yml/badge.svg)](https://github.com/dhis2/climate-tools/actions/workflows/deploy.yml)
 

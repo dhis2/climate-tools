@@ -278,3 +278,10 @@ footer.article a:hover {
 .article :where(h3):not(:where([class~="not-prose"], [class~="not-prose"] *)) {
   margin-top: 1em;
 }
+
+/* Open Geo Service notice on the front page: same width as the centered text below */
+.dhis2-note {
+  margin-top: 2.5rem !important;
+  margin-left: 10%;
+  margin-right: 10%;
+}
