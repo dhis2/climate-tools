@@ -17,6 +17,16 @@ An open, collaborative toolkit for accessing, processing, and uploading climate,
 
 ![](/images/climate-tools-illustration.png)
 
++++
+
+:::{note} Climate Tools is being replaced by Open Geo Service
+:class: col-page dhis2-note
+
+**[Open Geo Service](https://open-geo-service.dhis2.org/)** does what Climate Tools did, and more: it's an open-source geospatial data service that each country can run on its own infrastructure. It fetches climate and environmental data from sources such as CHIRPS, ERA5 and WorldPop, keeps it up to date, and allows custom processing and delivery of aggregated results to external services like DHIS2 and Chap.
+
+Open Geo Service is in early development and not yet officially released, so its features and interfaces may still change.
+:::
+
 +++ { "kind": "centered", "class": "dhis2-centered" }
 
 ### Flexible, open source guides and examples
